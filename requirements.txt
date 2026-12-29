@@ -1,0 +1,1 @@
+# Sin dependencias externas; utiliza la librería estándar de Python 3.13+ (sqlite3, dataclasses, pathlib, datetime).
